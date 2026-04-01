@@ -325,10 +325,3 @@ This project is built on the shoulders of the open-source community:
 
 ---
 
-## 📄 License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
----
-
-*Built with ❤️ using Python and deep learning.*
